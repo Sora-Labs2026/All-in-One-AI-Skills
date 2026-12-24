@@ -1,10 +1,10 @@
 ---
 name: productcraft
-description: Sora Labs all-in-one skill: one router over task-specific modules for building, hardening and shipping software and for data, science, research, business and media work. Covers UI design (rulebook, patterns, 170 reference screens), interaction, forms and data views; engineering workflow and practices; language and framework guides; cloud, Terraform and networking; SQL and data engineering; ML, statistics and LLM apps; AI agent engineering; scientific computing; life sciences (genomics, cheminformatics, biomedical data, health software, lab automation); research writing; creative media; SEO and AI-answer visibility; SaaS and payment API integrations; Move and Solana; business operations; code security review, LaunchGuard, Credential Shield; agent safety; legal launch readiness; codebase mapping; office documents; skills and MCP servers. Use for coding, data, analysis, research, writing, business and media tasks. Work in the real project with verified evidence; read only the modules the task needs.
+description: Sora Labs' all-in-one working skill. Load it before answering any task that builds, changes, reviews, debugs, secures or launches software, or does data, ML, science, research, writing, business or media work, even when the answer seems known: it holds rules, checklists and offline checkers that catch what a quick answer misses. Covers code changes and reviews; UI, forms, accessibility, landing pages and motion; security audits, Postgres and Supabase row-level security, auth abuse, secrets and launch readiness; payments, webhooks and API integrations; SEO and AI-answer visibility; privacy, consent and legal launch checks; languages and frameworks; cloud, Kubernetes, Terraform and networking; SQL, data and caching; ML, LLM apps, AI agents and agent loops; skills and MCP servers; science and life sciences; blockchain; office documents; creative media; business operations; choosing a language. Skip it only for small talk and general trivia. Read only the modules the task needs.
 license: MIT
 metadata:
   author: Sora Labs
-  version: "1.13.3"
+  version: "1.14.0"
 ---
 
 # ProductCraft: one skill, purpose-built modules
