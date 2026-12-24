@@ -1,5 +1,11 @@
 # Changelog
 
+## ProductCraft 1.14.0 (2026-12-24)
+
+- The skill description now says when to load the skill instead of listing its contents. Over two runs of each of seven relevant requests, the skill loaded in 14 of 14 runs (3 of 14 before) and stayed out of an unrelated question.
+- New `evals/` suite of eight cases that measures loading, module reads, and answer quality with and without the skill, plus `scripts/check_evals.py` (static check) and `scripts/eval_summary.py` (results summary). The static check and 16 tests run in CI.
+- First with/without result: mean score 0.90 with the skill and 0.84 without, a difference too small to be conclusive at this sample size. Relevant requests cost about 3.4 times as much with the skill loaded.
+
 ## ProductCraft 1.13.3 (2026-11-16)
 
 - New `modules/ui-distiller/references/precision-details.md`, a finishing pass on ten small CSS decisions, each with symptom, fix, code and check:
